@@ -16,7 +16,7 @@ I enjoy building various projects, exploring new tech developments, and turning 
   <img src="./assets/cpp.svg" alt="C++" title="C++" width="42" height="42" /> &nbsp;
   <img src="./assets/git.svg" alt="Git" title="Git" width="42" height="42" /> &nbsp;
   <img src="./assets/vscode.svg" alt="VS Code" title="VS Code" width="42" height="42" /> &nbsp;
-  <img src="./assets/gcolab.svg" alt="Google Colab" title="Google Colab" width="42" height="42" />
+  <img src="./assets/gcolab.svg" alt="Google Colab" title="Google Colab" width="42" height="42" /> &nbsp;
   <img src="./assets/jupyter.svg" alt="Jupyter" title="Jupyter" width="42" height="42" /> &nbsp;
   <img src="./assets/powerbi.svg" alt="Power BI" title="Power BI" width="42" height="42" /> &nbsp;
 </p>
