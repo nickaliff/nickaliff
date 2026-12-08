@@ -7,7 +7,7 @@ I enjoy building various projects, exploring new tech developments, and turning 
 
 ---
 
-## 🛠️ Core Stack
+### 🛠️ Core Stack
 
 <p align="left">
   <img src="./assets/python.svg" alt="Python" title="Python" width="42" height="42" /> &nbsp;
@@ -31,20 +31,20 @@ Honorable mentions:
 
 ---
 
-## 🎯 Current Focus
+### 🎯 Current Focus
 * 🔭 Building end-to-end **Data Science & Machine Learning** projects and deepening my skills
 * 🕹️ Building fun random projects out of data science
-* 💼 Open to opportunities in **Data Science, Data Analytics, and Machine Learning**
+* 💼 Open to opportunities in **Data Science, Data Analytics, Machine Learning, and AI**
 
 ---
 
-## ⭐ Fun Facts
+### ⭐ Fun Facts
 * 🐠 I enjoy **fishkeeping** as a hobby
 * 💻 Proud **ThinkPad** user
 
 ---
 
-## 📫 Let's Connect!
+### 📫 Let's Connect!
 * 🔗 **LinkedIn:** [linkedin.com/in/nikmaliff](https://linkedin.com/in/nikmaliff)
 * 📧 **Email:** [nickmaliff@gmail.com](mailto:nickmaliff@gmail.com)
 
