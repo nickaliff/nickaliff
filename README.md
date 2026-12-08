@@ -1,4 +1,4 @@
-# Hai! 👋 Welcome to my GitHub!
+# Hai! Welcome to my GitHub 👋🏼🙏🏼
 
 **Computer Science Graduate specializing in Data Science**  
 I enjoy building various projects, exploring new tech developments, and turning raw data into actionable insights.
