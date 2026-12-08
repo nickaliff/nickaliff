@@ -7,18 +7,18 @@ I enjoy building various projects, exploring new tech developments, and turning 
 
 ---
 
-### 🛠️ Core Stack
+## 🛠️ Core Stack
 
 <p align="left">
-  <img src="./assets/python.svg" alt="Python" title="Python" width="42" height="42" />
-  <img src="./assets/sql.svg" alt="SQL" title="SQL" width="42" height="42" />
-  <img src="./assets/r.svg" alt="R" title="R" width="42" height="42" />
-  <img src="./assets/cpp.svg" alt="C++" title="C++" width="42" height="42" />
-  <img src="./assets/git.svg" alt="Git" title="Git" width="42" height="42" />
-  <img src="./assets/jupyter.svg" alt="Jupyter" title="Jupyter" width="42" height="42" />
-  <img src="./assets/vscode.svg" alt="VS Code" title="VS Code" width="42" height="42" />
-  <img src="./assets/powerbi.svg" alt="Power BI" title="Power BI" width="42" height="42" />
+  <img src="./assets/python.svg" alt="Python" title="Python" width="42" height="42" /> &nbsp;
+  <img src="./assets/sql.svg" alt="SQL" title="SQL" width="42" height="42" /> &nbsp;
+  <img src="./assets/r.svg" alt="R" title="R" width="42" height="42" /> &nbsp;
+  <img src="./assets/cpp.svg" alt="C++" title="C++" width="42" height="42" /> &nbsp;
+  <img src="./assets/git.svg" alt="Git" title="Git" width="42" height="42" /> &nbsp;
+  <img src="./assets/vscode.svg" alt="VS Code" title="VS Code" width="42" height="42" /> &nbsp;
   <img src="./assets/gcolab.svg" alt="Google Colab" title="Google Colab" width="42" height="42" />
+  <img src="./assets/jupyter.svg" alt="Jupyter" title="Jupyter" width="42" height="42" /> &nbsp;
+  <img src="./assets/powerbi.svg" alt="Power BI" title="Power BI" width="42" height="42" /> &nbsp;
 </p>
 
 Honorable mentions:
@@ -31,21 +31,21 @@ Honorable mentions:
 
 ---
 
-### 🎯 Current Focus
+## 🎯 Current Focus
 * 🔭 Building end-to-end **Data Science & Machine Learning** projects and deepening my skills
-* 🕹️ Bulding fun random projects out of data science
+* 🕹️ Building fun random projects out of data science
 * 💼 Open to opportunities in **Data Science, Data Analytics, and Machine Learning**
 
 ---
 
-### ⭐ Fun Facts
+## ⭐ Fun Facts
 * 🐠 I enjoy **fishkeeping** as a hobby
 * 💻 Proud **ThinkPad** user
 
 ---
 
-### 📫 Let's Connect!
-* 🔗 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+## 📫 Let's Connect!
+* 🔗 **LinkedIn:** [linkedin.com/in/nikmaliff](https://linkedin.com/in/nikmaliff)
 * 📧 **Email:** [nickmaliff@gmail.com](mailto:nickmaliff@gmail.com)
 
 ---
